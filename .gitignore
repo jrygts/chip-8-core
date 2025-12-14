@@ -1,0 +1,8 @@
+# Ignore the compiled executable
+chip8_emu
+
+# Ignore standard object files (if me wake them later)
+*.o
+
+# Ignore standard swap files from text editors
+*.swp
